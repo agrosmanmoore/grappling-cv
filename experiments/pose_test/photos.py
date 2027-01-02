@@ -15,7 +15,7 @@ ROOT = next(p for p in Path(__file__).resolve().parents if (p / "ViCoS" / "annot
 IMAGES_DIR = ROOT / "ViCoS" / "images"
 if (IMAGES_DIR / "images").is_dir():
     IMAGES_DIR = IMAGES_DIR / "images"
-OUT = ROOT / "tests" / "pose_test"
+OUT = ROOT / "experiments" / "pose_test"
 PREFERENCES_FILE = OUT / "preferences.json"
 SEED = 7
 JOINTS = ["left shoulder", "right shoulder", "left elbow", "right elbow", "left wrist", "right wrist", "left hip", "right hip", "left knee", "right knee", "left ankle", "right ankle"]

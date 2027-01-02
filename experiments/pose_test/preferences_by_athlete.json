@@ -1,0 +1,802 @@
+{
+ "1501467:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0402981:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0503142:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0902664:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1402011:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0401578:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1409223:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1108724:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0501066:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0102043:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0503688:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1404904:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0200387:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0805951:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0402287:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0802624:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0400145:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0300341:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0906729:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0502510:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0703999:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0601942:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0300551:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0601681:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0900747:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0700302:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0504228:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1500678:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0504001:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1300243:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0807568:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0301663:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0602706:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0901062:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0602440:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0502022:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0903670:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1310438:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0205325:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0101466:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0803755:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1401883:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0602305:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1408172:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "1407019:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0401364:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1002369:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0300701:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0305017:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0501408:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0500590:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0705175:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0703575:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0300852:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0500256:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0506957:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1306617:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1304213:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1403362:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1405991:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0901511:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0501904:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0703383:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "1502913:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1401137:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1503447:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0606424:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0601551:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0908101:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0703064:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0702807:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "1406322:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1000297:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0700533:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0002394:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0303305:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0500633:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0805532:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0800985:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0603820:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1501032:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0505808:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0300356:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0701307:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0804491:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0103920:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0500440:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0502103:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1504504:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0802117:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1409763:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1408403:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0606942:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0302681:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1002128:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0402446:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0006542:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0908323:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0904441:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0600251:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0700827:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0003317:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0607414:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0506423:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0208399:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0204728:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0903860:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0600141:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0302362:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0500195:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "1402798:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0007652:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1407783:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0700371:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0703447:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1407427:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0300945:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0807502:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1505935:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1304727:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0005489:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0302909:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1410002:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0403875:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0903023:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0804704:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1505350:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0403445:1": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1501636:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0503427:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1007245:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1402210:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0207325:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0608335:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0907564:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0401032:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0301752:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1400419:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0603652:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0004443:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0403660:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0501303:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0108807:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1402505:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0502226:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0706270:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1403732:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0905992:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0800703:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1403973:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0708537:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0801592:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "1405510:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0701245:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0700864:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0501215:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0502832:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0702858:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0603088:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0301484:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0401152:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0303810:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1407646:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1504407:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1409069:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0801432:1": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0602372:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0608105:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0707184:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0303046:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0705839:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0905037:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0203054:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1006390:1": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0804996:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0805353:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0303231:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0006732:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0702004:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0700568:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1208163:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1405086:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "1504196:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0302575:1": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0706640:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0208927:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0807913:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0501646:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "0603249:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "1406465:1": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "0000861:2": {
+  "left": "ViCoS",
+  "winner": "tie"
+ },
+ "1500779:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0300816:2": {
+  "left": "SAM + PMPose",
+  "winner": "tie"
+ },
+ "0503594:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1407069:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1408713:2": {
+  "left": "ViCoS",
+  "winner": "SAM + PMPose"
+ },
+ "0106061:2": {
+  "left": "ViCoS",
+  "winner": "ViCoS"
+ },
+ "0604377:2": {
+  "left": "SAM + PMPose",
+  "winner": "SAM + PMPose"
+ },
+ "0701142:2": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ },
+ "1005481:1": {
+  "left": "SAM + PMPose",
+  "winner": "ViCoS"
+ }
+}

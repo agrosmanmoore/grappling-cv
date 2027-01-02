@@ -1,5 +1,5 @@
 ViCoS/
 __pycache__/
 .ipynb_checkpoints/
-src/results/
-tests/pose_test/masks/
+results/
+experiments/pose_test/masks/

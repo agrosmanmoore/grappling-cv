@@ -3,7 +3,7 @@ import pandas as pd
 from classifiers import MODELS
 from dataset import load_annotations, make_features
 from split import FOLDS, assign_folds, train_mask
-RESULTS = Path(__file__).with_name("results")
+RESULTS = Path(__file__).parent.parent / "results"
 # Neighboring frames are almost identical, so training uses 1 of every STRIDE
 STRIDE = 5
 UNSEEN_MATCH = 5
