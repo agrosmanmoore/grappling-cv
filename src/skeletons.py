@@ -6,11 +6,13 @@ from concurrent.futures import ThreadPoolExecutor
 import cv2
 import matplotlib.pyplot as plt
 import numpy as np
+import torch
 from tqdm import tqdm
 from dataset import ANNOTATIONS, has_pose, load_annotations
 from errors import draw_scene, find_photo
 from train import RESULTS, get_predictions
-from models.athlete_poses import SAME_PERSON, athletes_size, distance
+from models.athlete_poses import SAME_PERSON, AthletePoses, athletes_size, distance
+
 PARTS = ANNOTATIONS.parent / "sam_pmpose"
 SAM_ANNOTATIONS = ANNOTATIONS.parent / "annotations_sam_pmpose.json"
 FILLED_ANNOTATIONS = ANNOTATIONS.parent / "annotations_filled.json"
@@ -18,6 +20,7 @@ FILLED_ANNOTATIONS = ANNOTATIONS.parent / "annotations_filled.json"
 MAX_DISTANCE, MAX_CUT = 90, 10
 TRACKING_STEP = 5
 CHUNK = 64
+
 def pending_photos(photos, step):
     done = set(load_parts()[0])
     rows = np.flatnonzero(photos["frame"] % step == 0)
@@ -46,6 +49,17 @@ def measure_speed(model, photos, vicos, step, chunks=6):
     for rows in sample:
         process_chunk(model, photos, vicos, rows)
     return (time.perf_counter() - start) / max(sum(map(len, sample)), 1)
+def complete_skeletons(photos, vicos, step):
+    # Does only the photos without a skeleton. It can be stopped at any moment and continues from there
+    if not pending_photos(photos, step):
+        print("All the skeletons are ready")
+        return
+    model = AthletePoses()
+    seconds = measure_speed(model, photos, vicos, step)
+    print(f"{seconds:.2f} s per photo, about {len(pending_photos(photos, step)) * seconds / 3600:.1f} hours left")
+    make_skeletons(model, photos, vicos, step)
+    del model
+    torch.cuda.empty_cache()
 def make_skeletons(model, photos, vicos, step):
     chunks = make_chunks(pending_photos(photos, step))
     for rows in tqdm(chunks, unit="chunk"):
@@ -147,3 +161,4 @@ def get_fresh_predictions(name, annotations):
         # A photo without any skeleton has nothing to center
         warnings.filterwarnings("ignore", "All-NaN", RuntimeWarning)
         return get_predictions(name, annotations, retrain=stale)
+ 

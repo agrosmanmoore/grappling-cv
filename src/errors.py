@@ -35,6 +35,8 @@ def pick_scenes(results, columns, scenes):
             scene = mistakes[mistakes[columns[-1]] == answer]
             for other in chosen:
                 scene = scene[(scene["match"] != other["match"]) | ((scene["moment"] - other["moment"]).abs() > 1)]
+            if scene.empty:
+                continue
             worst = scene[scene["moment"] == scene["moment"].mode()[0]]
             chosen.append(worst.iloc[len(worst) // 2])
     return pd.DataFrame(chosen)
@@ -57,3 +59,4 @@ def find_photo(name):
         if path.exists():
             return path
     raise FileNotFoundError(f"{name}.jpg is not in {folder}")
+ 
